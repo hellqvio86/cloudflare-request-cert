@@ -4,7 +4,7 @@ requires-python = ">=3.10"
 
 [[package]]
 name = "acme"
-version = "5.10.0"
+version = "5.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -13,9 +13,9 @@ dependencies = [
     { name = "pyrfc3339" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6b/be/4ca266e21a1a3755b9c661a3c1bbfdac8b16aed08dfb846a291f09e17c11/acme-5.10.0.tar.gz", hash = "sha256:12f7de98431d39028e02daafe512a82a1496964cbebcfe6d9a115147c9ad1861", size = 91135, upload-time = "2026-11-10T23:40:04.426Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d1/8b/c634400276e543e3dbbde74c76d200edf01de24ae8a16dac8fc10c64f8db/acme-5.11.0.tar.gz", hash = "sha256:8921572593e197b769263a6fc665693eb0f3287c56ce480bb74b2f7130d05c44", size = 91630, upload-time = "2026-12-09T00:28:53.097Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0a/d9/e39b2a28b76fa030f6ec65893efed88fe0075354ccd526676e976a4d38ab/acme-5.10.0-py3-none-any.whl", hash = "sha256:406c2ee832ad7903cba9d300fb53c5f2a66b4fe0793ee0eb8b1a19760db3f71a", size = 95459, upload-time = "2026-11-10T23:39:44.512Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/de/f010757385e3bad936f4c6d0216d5ef22374a19eac832b0ca00026ce45d1/acme-5.11.0-py3-none-any.whl", hash = "sha256:38f50f8fc31ab8648ec6f9c012a030703a21c56f878f391faa8670d4e6769720", size = 95456, upload-time = "2026-12-09T00:28:37.266Z" },
 ]
 
 [[package]]
@@ -74,7 +74,7 @@ wheels = [
 
 [[package]]
 name = "certbot"
-version = "5.10.0"
+version = "5.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "acme" },
@@ -87,23 +87,23 @@ dependencies = [
     { name = "pyrfc3339" },
     { name = "pywin32", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fa/a3/a06463a47466d0fd140784fe038acdf56efc5679aebe13efe5d966de50fc/certbot-5.10.0.tar.gz", hash = "sha256:522517720f39b5ddb5a2841bda87f27693a1f58e9fa90d6823c288822cc9a204", size = 708614, upload-time = "2026-11-10T23:40:05.914Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/97/9d/98c4801e594b68a34f4604093ee9a16b0122aa137117c85b4cc6da43adba/certbot-5.11.0.tar.gz", hash = "sha256:c18e66171a8a0c2c7d8b4a48d25657c0c6e3df7d5924a3ecf2216ebe61408bd2", size = 713857, upload-time = "2026-12-09T00:29:04.577Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/40/6f/13c5ac38556c54fe0993befb45ae1035f4b3bd981f5bbcbef9a00540d9b5/certbot-5.10.0-py3-none-any.whl", hash = "sha256:a49bb7773b343e32871964983adb95140b1ef771566c5f090f4b7e3f45900f65", size = 783632, upload-time = "2026-11-10T23:39:46.137Z" },
+    { url = "https://files.pythonhosted.org/packages/6f/94/53ebb3aefd856991ea65823f5862aa3c64f6211e67689b08e43f3f1de63c/certbot-5.11.0-py3-none-any.whl", hash = "sha256:75740c60d13009386e36fa7696529b7374b9ee2a4d2ad54082bbb4b987765699", size = 784461, upload-time = "2026-12-09T00:28:51.783Z" },
 ]
 
 [[package]]
 name = "certbot-dns-cloudflare"
-version = "5.10.0"
+version = "5.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "acme" },
     { name = "certbot" },
     { name = "cloudflare" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3a/d3/9788021b444f74571fae50400849734d09ebacfa95acfb17a9025cd44ae9/certbot_dns_cloudflare-5.10.0.tar.gz", hash = "sha256:517e24e413687cacbd9147e2d8c2a586f8742e1dbaea23851bdbb25d26849533", size = 17847, upload-time = "2026-11-10T23:40:07.549Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/59/87/f98373cd70c0317dcd22c4dc41f44737f83c456d5215c7b5b57d30b7c8a1/certbot_dns_cloudflare-5.11.0.tar.gz", hash = "sha256:02c039db44ea1aeb70d14738ba717c3f018906c827afae72d391e958886dbaa3", size = 18005, upload-time = "2026-12-09T00:28:54.98Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7b/2d/048b23e0fc4dbbacd945aa5d91d703b95b1041f45456d94a9e4a37c582b6/certbot_dns_cloudflare-5.10.0-py3-none-any.whl", hash = "sha256:b6ecf056570d0d7b1a9fe85d01eae9f07060f76eca6b7f7c939ede5f58c49dee", size = 16042, upload-time = "2026-11-10T23:39:48.649Z" },
+    { url = "https://files.pythonhosted.org/packages/97/c8/a08c7c3f9ef4838d256278e17a22baee64775df9011ae085556b7981b8f6/certbot_dns_cloudflare-5.11.0-py3-none-any.whl", hash = "sha256:95daf6e479d57637b6621c6980792988531093f457a43b05a0634a7da5733acb", size = 16042, upload-time = "2026-12-09T00:28:39.181Z" },
 ]
 
 [[package]]
